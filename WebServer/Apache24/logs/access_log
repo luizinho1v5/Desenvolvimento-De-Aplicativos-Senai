@@ -248,3 +248,89 @@
 ::1 - - [25/Nov/2026:21:47:11 -0300] "GET /AtividadeCSS/ATV10/IMG/cyber.jpg HTTP/1.1" 304 -
 ::1 - - [25/Nov/2026:21:47:11 -0300] "GET /AtividadeCSS/ATV10/IMG/cs2.jpg HTTP/1.1" 304 -
 ::1 - - [25/Nov/2026:21:47:11 -0300] "GET /AtividadeCSS/ATV10/IMG/valorant.jpg HTTP/1.1" 304 -
+::1 - - [02/Dec/2026:20:50:03 -0300] "GET / HTTP/1.1" 200 514
+::1 - - [02/Dec/2026:20:50:03 -0300] "GET /favicon.ico HTTP/1.1" 404 236
+::1 - - [02/Dec/2026:20:50:04 -0300] "GET /AtividadeCSS/ HTTP/1.1" 200 377
+::1 - - [02/Dec/2026:20:50:05 -0300] "GET /AtividadeCSS/ATV10/ HTTP/1.1" 200 2781
+::1 - - [02/Dec/2026:20:50:05 -0300] "GET /AtividadeCSS/ATV10/CSS/style.css HTTP/1.1" 200 -
+::1 - - [02/Dec/2026:20:50:05 -0300] "GET /AtividadeCSS/ATV10/IMG/cs2.jpg HTTP/1.1" 200 16451
+::1 - - [02/Dec/2026:20:50:05 -0300] "GET /AtividadeCSS/ATV10/IMG/cyber.jpg HTTP/1.1" 200 24927
+::1 - - [02/Dec/2026:20:50:05 -0300] "GET /AtividadeCSS/ATV10/IMG/valorant.jpg HTTP/1.1" 200 66367
+::1 - - [02/Dec/2026:21:01:14 -0300] "GET / HTTP/1.1" 200 514
+::1 - - [02/Dec/2026:21:01:18 -0300] "GET /AtividadeCSS/ HTTP/1.1" 200 377
+::1 - - [02/Dec/2026:21:01:19 -0300] "GET /AtividadeCSS/ATV08/ HTTP/1.1" 200 372
+::1 - - [02/Dec/2026:21:01:21 -0300] "GET /AtividadeCSS/ATV08/css/ HTTP/1.1" 200 350
+::1 - - [02/Dec/2026:21:01:22 -0300] "GET /AtividadeCSS/ATV08/css/style1a.css HTTP/1.1" 200 133
+::1 - - [02/Dec/2026:21:01:24 -0300] "GET /AtividadeCSS/ATV08/index1a.html HTTP/1.1" 200 302
+::1 - - [02/Dec/2026:21:01:34 -0300] "-" 408 -
+::1 - - [02/Dec/2026:21:01:35 -0300] "GET /AtividadeCSS/ATV08/index1a.html HTTP/1.1" 304 -
+::1 - - [02/Dec/2026:21:01:46 -0300] "GET /AtividadeCSS/ATV08/index1a.html HTTP/1.1" 304 -
+::1 - - [02/Dec/2026:21:01:47 -0300] "GET /AtividadeCSS/ATV08/index1a.html HTTP/1.1" 304 -
+::1 - - [02/Dec/2026:21:01:47 -0300] "GET /AtividadeCSS/ATV08/index1a.html HTTP/1.1" 304 -
+::1 - - [02/Dec/2026:21:02:05 -0300] "GET /AtividadeCSS/ATV08/index1a.html HTTP/1.1" 304 -
+::1 - - [02/Dec/2026:21:02:16 -0300] "GET /AtividadeCSS/ATV08/index1a.html HTTP/1.1" 200 306
+::1 - - [02/Dec/2026:21:02:16 -0300] "GET /AtividadeCSS/ATV08/css/style1a.css HTTP/1.1" 200 134
+::1 - - [02/Dec/2026:21:02:36 -0300] "-" 408 -
+::1 - - [02/Dec/2026:21:04:43 -0300] "GET /AtividadeCSS/ATV08/index1a.html HTTP/1.1" 304 -
+::1 - - [02/Dec/2026:21:04:43 -0300] "GET /AtividadeCSS/ATV08/css/style1a.css HTTP/1.1" 304 -
+::1 - - [02/Dec/2026:21:04:44 -0300] "GET /AtividadeCSS/ATV08/index1a.html HTTP/1.1" 304 -
+::1 - - [02/Dec/2026:21:04:44 -0300] "GET /AtividadeCSS/ATV08/index1a.html HTTP/1.1" 304 -
+::1 - - [02/Dec/2026:21:04:48 -0300] "GET /AtividadeCSS/ATV08/ HTTP/1.1" 200 422
+::1 - - [02/Dec/2026:21:04:49 -0300] "GET /AtividadeCSS/ATV08/index1b.html HTTP/1.1" 200 458
+::1 - - [02/Dec/2026:21:04:50 -0300] "GET /AtividadeCSS/ATV08/index1b.html HTTP/1.1" 304 -
+::1 - - [02/Dec/2026:21:05:03 -0300] "-" 408 -
+::1 - - [02/Dec/2026:21:05:36 -0300] "GET /AtividadeCSS/ATV08/ HTTP/1.1" 200 472
+::1 - - [02/Dec/2026:21:05:37 -0300] "GET /AtividadeCSS/ATV08/index1c.html HTTP/1.1" 200 393
+::1 - - [02/Dec/2026:21:05:56 -0300] "-" 408 -
+::1 - - [02/Dec/2026:21:09:09 -0300] "GET /AtividadeCSS/ATV08/ HTTP/1.1" 200 522
+::1 - - [02/Dec/2026:21:09:10 -0300] "GET /AtividadeCSS/ATV08/index2a.html HTTP/1.1" 200 262
+::1 - - [02/Dec/2026:21:09:11 -0300] "GET /AtividadeCSS/ATV08/index2a.html HTTP/1.1" 304 -
+::1 - - [02/Dec/2026:21:09:29 -0300] "-" 408 -
+::1 - - [02/Dec/2026:21:09:38 -0300] "GET /AtividadeCSS/ATV08/index2a.html HTTP/1.1" 200 330
+::1 - - [02/Dec/2026:21:09:38 -0300] "GET /AtividadeCSS/ATV08/css/style2a.css HTTP/1.1" 200 50
+::1 - - [02/Dec/2026:21:09:58 -0300] "-" 408 -
+::1 - - [02/Dec/2026:21:11:54 -0300] "GET /AtividadeCSS/ATV08/ HTTP/1.1" 200 572
+::1 - - [02/Dec/2026:21:11:55 -0300] "GET /AtividadeCSS/ATV08/index2b.html HTTP/1.1" 200 308
+::1 - - [02/Dec/2026:21:12:02 -0300] "GET /AtividadeCSS/ATV08/index2b.html HTTP/1.1" 200 323
+::1 - - [02/Dec/2026:21:12:02 -0300] "GET /AtividadeCSS/ATV08/css/style2b.css HTTP/1.1" 200 52
+::1 - - [02/Dec/2026:21:12:09 -0300] "GET /AtividadeCSS/ATV08/index2b.html HTTP/1.1" 200 323
+::1 - - [02/Dec/2026:21:12:09 -0300] "GET /AtividadeCSS/ATV08/css/style2b.css HTTP/1.1" 304 -
+::1 - - [02/Dec/2026:21:12:29 -0300] "-" 408 -
+::1 - - [02/Dec/2026:21:19:07 -0300] "GET /AtividadeCSS/ATV08/ HTTP/1.1" 200 656
+::1 - - [02/Dec/2026:21:19:08 -0300] "GET /AtividadeCSS/ATV08/index2c.html HTTP/1.1" 200 340
+::1 - - [02/Dec/2026:21:19:08 -0300] "GET /AtividadeCSS/ATV08/css/style2c.css HTTP/1.1" 200 53
+::1 - - [02/Dec/2026:21:19:08 -0300] "GET /AtividadeCSS/ATV08/img/confia.jpg HTTP/1.1" 200 24646
+::1 - - [02/Dec/2026:21:19:08 -0300] "GET /AtividadeCSS/ATV08/css/confia.jpg HTTP/1.1" 404 236
+::1 - - [02/Dec/2026:21:19:42 -0300] "GET /AtividadeCSS/ATV08/index2c.html HTTP/1.1" 200 301
+::1 - - [02/Dec/2026:21:19:42 -0300] "GET /AtividadeCSS/ATV08/css/style2c.css HTTP/1.1" 304 -
+::1 - - [02/Dec/2026:21:19:43 -0300] "GET /AtividadeCSS/ATV08/index2c.html HTTP/1.1" 304 -
+::1 - - [02/Dec/2026:21:19:43 -0300] "GET /AtividadeCSS/ATV08/index2c.html HTTP/1.1" 304 -
+::1 - - [02/Dec/2026:21:19:43 -0300] "GET /AtividadeCSS/ATV08/index2c.html HTTP/1.1" 304 -
+::1 - - [02/Dec/2026:21:19:50 -0300] "GET /AtividadeCSS/ATV08/index2c.html HTTP/1.1" 200 303
+::1 - - [02/Dec/2026:21:19:50 -0300] "GET /AtividadeCSS/ATV08/css/style2c.css HTTP/1.1" 304 -
+::1 - - [02/Dec/2026:21:19:51 -0300] "GET /AtividadeCSS/ATV08/index2c.html HTTP/1.1" 304 -
+::1 - - [02/Dec/2026:21:20:10 -0300] "-" 408 -
+::1 - - [02/Dec/2026:21:20:23 -0300] "GET /AtividadeCSS/ATV08/index2c.html HTTP/1.1" 304 -
+::1 - - [02/Dec/2026:21:20:23 -0300] "GET /AtividadeCSS/ATV08/css/style2c.css HTTP/1.1" 200 60
+::1 - - [02/Dec/2026:21:20:23 -0300] "GET /AtividadeCSS/ATV08/img/confia.jpg HTTP/1.1" 304 -
+::1 - - [02/Dec/2026:21:20:32 -0300] "GET /AtividadeCSS/ATV08/index2c.html HTTP/1.1" 200 297
+::1 - - [02/Dec/2026:21:20:32 -0300] "GET /AtividadeCSS/ATV08/css/style2c.css HTTP/1.1" 304 -
+::1 - - [02/Dec/2026:21:20:52 -0300] "-" 408 -
+::1 - - [02/Dec/2026:21:23:18 -0300] "GET /AtividadeCSS/ATV08/ HTTP/1.1" 200 706
+::1 - - [02/Dec/2026:21:23:19 -0300] "GET /AtividadeCSS/ATV08/index2c.html HTTP/1.1" 304 -
+::1 - - [02/Dec/2026:21:23:19 -0300] "GET /AtividadeCSS/ATV08/css/style2c.css HTTP/1.1" 304 -
+::1 - - [02/Dec/2026:21:23:22 -0300] "GET /AtividadeCSS/ATV08/index2d.html HTTP/1.1" 200 305
+::1 - - [02/Dec/2026:21:23:22 -0300] "GET /AtividadeCSS/ATV08/css/style2d.css HTTP/1.1" 200 94
+::1 - - [02/Dec/2026:21:23:24 -0300] "GET /AtividadeCSS/ATV08/index2d.html HTTP/1.1" 304 -
+::1 - - [02/Dec/2026:21:23:38 -0300] "GET /AtividadeCSS/ATV08/index2d.html HTTP/1.1" 304 -
+::1 - - [02/Dec/2026:21:23:38 -0300] "GET /AtividadeCSS/ATV08/css/style2d.css HTTP/1.1" 200 102
+::1 - - [02/Dec/2026:21:23:38 -0300] "GET /AtividadeCSS/ATV08/img/confia.jpg HTTP/1.1" 304 -
+::1 - - [02/Dec/2026:21:23:58 -0300] "-" 408 -
+::1 - - [02/Dec/2026:21:24:59 -0300] "GET /AtividadeCSS/ATV08/ HTTP/1.1" 200 756
+::1 - - [02/Dec/2026:21:25:00 -0300] "GET /AtividadeCSS/ATV08/index2e.html HTTP/1.1" 200 305
+::1 - - [02/Dec/2026:21:25:00 -0300] "GET /AtividadeCSS/ATV08/css/style2d.css HTTP/1.1" 304 -
+::1 - - [02/Dec/2026:21:25:01 -0300] "GET /AtividadeCSS/ATV08/index2e.html HTTP/1.1" 304 -
+::1 - - [02/Dec/2026:21:25:07 -0300] "GET /AtividadeCSS/ATV08/index2e.html HTTP/1.1" 200 305
+::1 - - [02/Dec/2026:21:25:07 -0300] "GET /AtividadeCSS/ATV08/css/style2e.css HTTP/1.1" 200 103
+::1 - - [02/Dec/2026:21:25:07 -0300] "GET /AtividadeCSS/ATV08/img/confia.jpg HTTP/1.1" 304 -
+::1 - - [02/Dec/2026:21:25:27 -0300] "-" 408 -

@@ -1,0 +1,4 @@
+.imagemnorepeat{
+    background-image: url("../img/confia.jpg");
+    background-repeat: no-repeat;
+}
